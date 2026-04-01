@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Test User",
+    "email": "test@example.com",
+    "password": "hashed_password_placeholder",
+    "history": [
+      {
+        "symptoms": "fever and cough",
+        "diagnosis": "Possible viral infection such as flu",
+        "createdAt": "2026-04-01T00:00:00Z"
+      }
+    ]
+  }
+]
